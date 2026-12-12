@@ -7,7 +7,7 @@ A simple command-line expense tracker written in Python. Record your income and 
 - **Add transactions**: record type (income/expense), amount, category, and description
 - **View all transactions**: list every saved record with formatted amounts
 - **Summary per category**: total spending for each category, plus total income, total expenses, and balance
-- **Persistent storage**: data is saved to `tracer.json` and loaded automatically on startup
+- **Persistent storage**: data is saved to `trakcer.json` and loaded automatically on startup
 - **Input validation**: handles invalid menu choices, non-numeric amounts, and missing or corrupted data files
 
 ## Requirements
