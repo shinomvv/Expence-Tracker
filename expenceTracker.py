@@ -1,6 +1,6 @@
 import json
 
-NAMA_FILE = "tracer.json"
+NAMA_FILE = "tracker.json"
 
 def muat():
     try:
