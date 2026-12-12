@@ -16,7 +16,7 @@ def simpan(data):
 def rp(n):
     return f"{n:,}".replace(",", ".")
 
-lists = muat()   # ganti "lists = []" jadi ini
+lists = muat()   
 
 def inputan():
     print("\n=== EXPENSE TRACKER ===")
@@ -90,7 +90,7 @@ while hasil != 0:
         baru = menu1()
         if baru is not None:
             lists.append(baru)
-            simpan(lists)          # simpan LIST-nya, bukan cuma 1 dict
+            simpan(lists)          
             print("Transaksi tersimpan!")
     elif hasil == 2:
         menu2(lists)
