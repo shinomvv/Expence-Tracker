@@ -45,7 +45,7 @@ Saldo      : Rp435.000
 
 ## Data format
 
-Transactions are stored in `tracer.json` as a list of objects:
+Transactions are stored in `tracker.json` as a list of objects:
 
 ```json
 [
